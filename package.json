@@ -10,17 +10,17 @@
     "pages:deploy": "wrangler pages deploy out --project-name=cgt-compound-calculator"
   },
   "dependencies": {
-    "next": "16.3.8",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^25.9.3",
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.5",
-    "tailwindcss": "^4.3.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "wrangler": "^4.146.0"
+    "wrangler": "^4.177.0"
   }
 }
